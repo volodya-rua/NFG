@@ -12,6 +12,8 @@ Everything here appears in the app's Gallery, where it can be previewed, downloa
 | `dynamic-island/images` | Pictures for the Dynamic Island. |
 | `dynamic-island/videos` | Videos for the Dynamic Island. |
 | `themes` | Whole themes: one text file each, holding the theme's share code from NetherFlow. |
+| `fonts` | Fonts for the lyrics: TTF, OTF or WOFF2. Its licence, if it has one, beside it as `<Font name>.license.txt`. |
+| `emoji` | Emoji fonts: TTF, OTF or WOFF2. Its licence, if it has one, beside it as `<Font name>.license.txt`. |
 
 ## Adding to the Gallery
 
